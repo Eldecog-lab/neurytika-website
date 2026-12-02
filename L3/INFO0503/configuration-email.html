@@ -1,9 +1,0 @@
-<!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Vérification email INFO0503</title><style>body{font:18px/1.6 system-ui;max-width:760px;margin:60px auto;padding:24px;color:#142f3e}button{font:inherit;padding:12px 20px}</style></head>
-<body><h1>Vérification email L3 INFO0503</h1><p>Essai technique : un message de configuration sera adressé à olivier@celeste.aero depuis le site du laboratoire. Aucune réponse étudiante.</p><button id="activate">Vérifier le routage pour Olivier</button><pre id="status" role="status" style="white-space:pre-wrap"></pre><p><a href="/L3/INFO0503/">Retour au laboratoire</a></p><script type="module">
-const button=document.getElementById('activate'),status=document.getElementById('status');
-button.addEventListener('click',async()=>{
-button.disabled=true;status.textContent='Envoi de la demande de vérification…';
-const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),90000);
-try{const r=await fetch('https://formsubmit.co/ajax/olivier%40celeste.aero',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},signal:controller.signal,body:JSON.stringify({name:'Test technique INFO0503',message:'Vérification technique du service email depuis ai.celeste.aero pour le laboratoire L3 INFO0503. Aucune donnée étudiante. Demande autorisée par Olivier Manette.',_subject:'L3 INFO0503 — Vérification email depuis ai.celeste.aero',_template:'table',_url:'https://ai.celeste.aero/L3/INFO0503/'})});const body=await r.text();status.textContent='HTTP '+r.status+'\n'+body;}catch(e){status.textContent=e.name==='AbortError'?'Le service n’a pas répondu dans le délai prévu. Aucun envoi confirmé.':e.message;}finally{clearTimeout(timer);button.disabled=false;}
-});</script></body></html>
