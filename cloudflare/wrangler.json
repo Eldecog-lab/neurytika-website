@@ -1,0 +1,12 @@
+{
+  "name": "celeste-ai",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-12-01",
+  "d1_databases": [
+    {
+      "binding": "AUDIENCE",
+      "database_name": "celeste-audience",
+      "database_id": "eb282281-8623-48d0-bc7e-4f521588f037"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+Celeste AI server counters — deployed 2026-12-06; custom-domain TLS verification in progress
+
+Source: Eldecog-lab/neurytika-website; snapshot cloned on 2026-12-06.
+Build: python3 cloudflare/build.py
+Test: node cloudflare/test.mjs
+Artifact: cloudflare/dist (do NOT deploy repository root or internal records).
+
+Cloudflare setup:
+1. Sign in/create user-owned account. Free plan only. No paid upgrade.
+2. Create D1 database celeste-audience. Run schema.sql once.
+3. Create Pages project celeste-ai; bind database as AUDIENCE.
+4. From cloudflare/: npx --yes wrangler@4.171.0 pages deploy dist --project-name=celeste-ai --branch=main
+   Wrangler compiles _worker.js. Dashboard drag/drop also supports _worker.js (not functions/ compilation).
+5. Keep previews on pages.dev excluded. Verify page and asset responses against GitHub.
+6. Configure ai.celeste.aero in Pages first; then replace only its CNAME at current DNS provider.
+   Preserve celeste.aero, www, MX, TXT and all other DNS records. Capture old CNAME for rollback.
+7. Retain the old GitHub Pages custom domain and redirect behavior until old URL behavior is verified.
+   Never point a proxy back at an origin that redirects to itself.
+8. Check https, every existing sitemap URL, canonical URLs, hreflang, L3 gate, forms and assets.
+9. Confirm database increments using an isolated test database + local hostname override in a
+   test build, not production counters. Production internal/test requests must not increment.
+10. Use report.sql in D1 console / export for the weekly report, not old GA.
+
+Exclusions:
+Enter https://ai.celeste.aero/?audience=internal BEFORE any production browser checks.
+The server issues a shared value (not a unique identifier) HttpOnly exclusion cookie for
+six months, only for this explicit request. This is a user-requested exclusion preference.
+?audience=test is also excluded, never recorded to production. Preview hostnames always excluded.
+?audience=public clears exclusion. An old localStorage-only exclusion cannot be read by the
+server on the first request; all internal browsers must establish the new exclusion cookie
+before cutover. analytics.js migrates later requests, not that first request.
+Synthetic names still mark form submissions TEST through the preserved JS API.
+
+Privacy/data:
+Only an allowlisted pathname, branch, language, Paris calendar day, audience category and
+integer count are stored. No IP, query, referrer, form values, browser string or session ID.
+Known bots classified in-memory by user-agent, never store the raw header. Unclassified requests
+are not proven human. Refreshes count. L3 count measures gate requests, not successful login.
+The counter does not inspect/decrypt any educational content.
+No cross-page journey, conversion attribution, or unique-person count.
+Page requests use Cache-Control private,no-store; static assets retain original caching.
+Database failures must not break pages (counts may be lost); monitor D1 failures/quotas.
+Free Functions limit shared with account; configure fail-open on quota exhaustion where supported.
+Counters should be purged after 13 months using scheduled maintenance SQL below; exclude
+that maintenance from public artifacts. Do not retain raw request logs for analytics.
+DELETE FROM daily_counts WHERE day < date('now','-13 months');
+Provider security/hosting logs are separate: review applicable Cloudflare DPA, subprocessors,
+transfers, security defaults before release. No claim of CNIL certification.
+The server-only design does not guarantee other site integrations are consent exempt.
+
+Before removing existing GA in production:
+The build replaces analytics.js only in dist, not on live GitHub. Verify no remaining live
+GA requests or audience banner, and preserve forms and test-submission behavior.
+Review footer information EN/FR/ES. Update Friday follow-up after successful migration.
+
+Production: celeste-ai; D1 celeste-audience (EU); AUDIENCE binding verified.
+Free plan / fail-open verified in Pages settings. No web analytics beacon enabled.
+Credentials: Wrangler OAuth with macOS keyring, account:read user:read pages:write d1:write.
+No token is stored in this repository.
+Real remote counter test: live-test-verified.json, all 61 pages and exclusion checks passed.
+Provider documents: https://www.cloudflare.com/cloudflare-customer-dpa/
+https://www.cloudflare.com/privacypolicy/ and https://www.cloudflare.com/subprocessors/
+Cloudflare processes technical connection data for delivery/security; aggregate D1 storage is EU.
+Do not describe this as an independent CNIL certification or an EU-only global delivery network.
+DNS rollback if needed: change only ai.celeste.aero CNAME from celeste-ai.pages.dev to eldecog-lab.github.io (TTL 3600).
+All other Wix DNS records and DNSSEC were verified unchanged.

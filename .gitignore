@@ -1,0 +1,8 @@
+.wrangler/
+cloudflare/dist/
+cloudflare/test-deploy/
+cloudflare/site.zip
+cloudflare/worker.generated.mjs
+cloudflare/pages.json
+cloudflare/*test*.json
+cloudflare/status.json
