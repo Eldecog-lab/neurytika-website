@@ -1,4 +1,4 @@
-Celeste AI server counters — deployed 2026-12-06; custom-domain TLS verification in progress
+Celeste AI server counters — deployed and verified on ai.celeste.aero, 2026-12-06
 
 Source: Eldecog-lab/neurytika-website; snapshot cloned on 2026-12-06.
 Build: python3 cloudflare/build.py
@@ -7,7 +7,7 @@ Artifact: cloudflare/dist (do NOT deploy repository root or internal records).
 
 Cloudflare setup:
 1. Sign in/create user-owned account. Free plan only. No paid upgrade.
-2. Create D1 database celeste-audience. Run schema.sql once.
+2. Create D1 database celeste-audience. Run schema.sql and views.sql once.
 3. Create Pages project celeste-ai; bind database as AUDIENCE.
 4. From cloudflare/: npx --yes wrangler@4.171.0 pages deploy dist --project-name=celeste-ai --branch=main
    Wrangler compiles _worker.js. Dashboard drag/drop also supports _worker.js (not functions/ compilation).
@@ -64,3 +64,13 @@ Cloudflare processes technical connection data for delivery/security; aggregate 
 Do not describe this as an independent CNIL certification or an EU-only global delivery network.
 DNS rollback if needed: change only ai.celeste.aero CNAME from celeste-ai.pages.dev to eldecog-lab.github.io (TTL 3600).
 All other Wix DNS records and DNSSEC were verified unchanged.
+
+Final verification: HTTPS certificate active; all 199 checked pages/assets matched the deployed files.
+61 paths in 21 sections; original 58 index pages byte-for-byte unchanged.
+Mobile EN/FR/ES: no horizontal overflow; L3 access gate preserved; no GA script loaded.
+Private statistics: Cloudflare D1 > celeste-audience > Explore Data > audience_28_jours / audience_par_jour.
+The 28-day view shows complete UTC days; daily data itself is grouped on Paris dates. For weekly Paris reports,
+use explicit calendar-date bounds in SQL, avoiding UTC date rollover around midnight.
+For future changes: sync current main, run build.py + test.mjs, deploy from cloudflare/ using Wrangler.
+GitHub pushes alone do not update this Direct Upload Pages project.
+Production counters can include unidentified automated traffic. Never label unclassified requests as people.
