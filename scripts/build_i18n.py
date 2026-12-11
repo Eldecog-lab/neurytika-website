@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://ai.celeste.aero/'
 PREFIX = '/'
 ROUTES = {
+ 'frugal-ai': {'en': 'frugal-ai/', 'fr': 'fr/ia-frugale/', 'es': 'es/ia-frugal/'},
  'evidence': {'en':'evidence/','fr':'fr/preuves/','es':'es/evidencia/'},
  'home': {'en':'','fr':'fr/','es':'es/'},
  'product': {'en':'neurytika-software/','fr':'fr/logiciel-neurytika/','es':'es/software-neurytika/'},
@@ -172,6 +173,7 @@ def build_page(key,source,lang):
         contact=s.select_one('section.contact')
         if contact:contact.insert_before(banner)
         else:s.main.append(banner)
+    # Frugal AI is also linked by the shared directory.
     directory=s.new_tag('nav',attrs={'id':'site-directory','class':'wrap site-directory','aria-label':DIRECTORY[lang]['label'],'data-i18n-ui':'directory'})
     for heading,items in DIRECTORY[lang]['groups']:
         group=s.new_tag('div');title=s.new_tag('h2');title.string=heading;group.append(title)
@@ -184,6 +186,8 @@ def build_page(key,source,lang):
             li.append(link);items_list.append(li)
         if heading=='Neurytika':
             li=s.new_tag('li');a=s.new_tag('a',href=quiz_href);a.string=QUIZ_CTA[lang][0];li.append(a);items_list.append(li)
+        if heading == DIRECTORY[lang]['groups'][0][0]:
+            li=s.new_tag('li');a=s.new_tag('a',href=PREFIX+ROUTES['frugal-ai'][lang]);a.string={'en':'Frugal AI & Green AI','fr':'IA frugale & Green AI','es':'IA frugal y Green AI'}[lang];li.append(a);items_list.append(li)
         group.append(items_list);directory.append(group)
     s.select_one('footer.footer').insert_before(directory)
     out=ROOT/ROUTES[key][lang]/'index.html';out.parent.mkdir(parents=True,exist_ok=True);out.write_text(str(s)+'\n')

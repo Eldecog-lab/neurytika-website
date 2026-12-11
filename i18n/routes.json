@@ -93,5 +93,10 @@
     "en": "find-your-ai/",
     "fr": "fr/trouver-votre-solution/",
     "es": "es/encuentre-su-solucion/"
+  },
+  "frugal-ai": {
+    "en": "frugal-ai/",
+    "fr": "fr/ia-frugale/",
+    "es": "es/ia-frugal/"
   }
 }

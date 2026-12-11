@@ -1,0 +1,278 @@
+{
+  "fr": {
+    "title": "IA frugale & Green AI : apprendre en continu, décider avec confiance",
+    "intro": "Mettez le calcul au service de vos experts. Avec Neurytika, Celeste AI associe apprentissage incrémental, preuves explicites et choix de déploiement pour construire une IA prédictive adaptée à vos ressources.",
+    "cta": "Évaluer votre projet d’IA frugale",
+    "proof": "Voir les preuves existantes",
+    "why": "La frugalité commence par le besoin métier",
+    "definition": "L’IA frugale vise à mobiliser les ressources utiles à un objectif précis. Le Green AI invite à évaluer l’efficacité du calcul aux côtés de la qualité prédictive. Pour votre organisation, le point de départ est une décision à améliorer, des données pertinentes et des critères de réussite mesurables.",
+    "pillars": [
+      [
+        "Apprendre progressivement",
+        "ERC met à jour les compteurs associés aux observations et à leurs classes. Une nouvelle observation validée peut enrichir le modèle existant sans reprendre tout l’apprentissage depuis le début."
+      ],
+      [
+        "Comprendre avant d’agir",
+        "Neurytika rend visibles les combinaisons de caractéristiques et les observations qui soutiennent une proposition. Vos experts les examinent, discutent le résultat et conservent la décision finale."
+      ],
+      [
+        "Dimensionner le déploiement",
+        "Sur votre infrastructure ou dans le cloud de votre choix : le pilote sert à choisir une configuration adaptée au volume, à la latence et à la fréquence des mises à jour."
+      ]
+    ],
+    "loop": "Un apprentissage qui capitalise sur votre expertise",
+    "steps": [
+      "Observation nouvelle",
+      "Validation du résultat réel",
+      "Mise à jour des compteurs",
+      "Évaluation et décision experte"
+    ],
+    "looptext": "Le retour validé apporte une nouvelle donnée d’apprentissage. L’équipe contrôle la qualité des observations et évalue les versions du modèle avant leur mise en service.",
+    "evidence": "Notre apport, documenté dans la recherche",
+    "evtext": "L’article ERC publié dans Neurocomputing décrit une règle d’apprentissage en un passage et analyse les coûts de calcul et de mémoire. Les expériences de la section 6.5 ont été réalisées sur une plateforme Intel Xeon à 2 vCPU et 16 Go de RAM, sans GPU. C’est une base concrète pour étudier un déploiement sur CPU.",
+    "evsub": "Le dossier de preuves présente les résultats de classification publiés et un véritable rapport Neurytika. Le pilote complète ces éléments par des mesures d’énergie et d’utilisation des ressources sur votre environnement.",
+    "cases": "Trois situations où cette approche prend du sens",
+    "examples": [
+      [
+        "Réseaux et infrastructures",
+        "Un expert examine une proposition de priorisation, vérifie les éléments disponibles puis valide le résultat observé. Les nouveaux cas enrichissent progressivement le modèle."
+      ],
+      [
+        "Qualité industrielle",
+        "Les équipes rapprochent les mesures de production des résultats de contrôle validés. Elles examinent les motifs associés aux défauts et évaluent les mises à jour successives."
+      ],
+      [
+        "Services publics et organisations réglementées",
+        "Les agents disposent d’éléments explicites pour examiner une proposition et la discuter. Le projet articule pertinence des données, traçabilité et maîtrise du déploiement."
+      ]
+    ],
+    "casenote": "Exemples de pilotes à construire avec vos équipes.",
+    "measure": "Un pilote pour mesurer la valeur et les ressources",
+    "metrics": [
+      [
+        "Qualité et utilité",
+        "Comparer les prédictions sur un jeu de test séparé et faire examiner les explications par les experts."
+      ],
+      [
+        "Calcul et mémoire",
+        "Mesurer le temps d’apprentissage initial, le coût d’une mise à jour, la latence et la mémoire maximale."
+      ],
+      [
+        "Énergie et périmètre",
+        "Mesurer l’énergie sur le matériel choisi ; documenter le volume, les transferts, la durée de vie du matériel et les hypothèses carbone."
+      ],
+      [
+        "Comparaison équitable",
+        "Comparer à une solution de référence sur les mêmes données et le même matériel, à qualité de service définie."
+      ]
+    ],
+    "ref": "Des références pour cadrer votre démarche",
+    "afnor": "AFNOR SPEC 2314 propose un cadre pour mesurer et réduire l’impact environnemental de l’IA et étayer les allégations.",
+    "green": "Green AI propose d’évaluer l’efficacité aux côtés de la précision.",
+    "cnil": "La CNIL recommande de limiter les données traitées à celles qui sont pertinentes et nécessaires à la finalité.",
+    "refnote": "Ces références orientent la démarche d’évaluation ; les résultats environnementaux sont établis par les mesures du projet.",
+    "faq": "Vos questions sur l’IA frugale",
+    "qa": [
+      [
+        "L’apprentissage incrémental peut-il éviter un réentraînement complet ?",
+        "ERC peut intégrer des observations étiquetées par mise à jour de ses compteurs. Le protocole du pilote précise quand mettre à jour le modèle, comment contrôler la qualité et comment gérer les évolutions du problème."
+      ],
+      [
+        "Comment connaître le gain énergétique de mon projet ?",
+        "Nous définissons ensemble un scénario de référence, un matériel et une qualité cible, puis mesurons l’apprentissage, les mises à jour et l’inférence. Les résultats distinguent énergie mesurée et estimation carbone."
+      ],
+      [
+        "Le déploiement local suffit-il pour être frugal ?",
+        "Le choix local ou cloud s’évalue avec le taux d’utilisation du matériel, les volumes, les échanges de données et les besoins de service. Le pilote permet de comparer ces paramètres."
+      ]
+    ],
+    "next": "Construisons une IA utile, explicable et proportionnée",
+    "nexttext": "Apportez un cas métier et un échantillon de données. Nous cadrons avec vos experts les résultats attendus, les observations à valider et les ressources à mesurer.",
+    "demo": "Voir la démonstration réseau électrique",
+    "label": "IA frugale & Green AI"
+  },
+  "en": {
+    "title": "Frugal AI & Green AI: learn continuously, decide with confidence",
+    "intro": "Put computation to work for your experts. With Neurytika, Celeste AI combines incremental learning, explicit evidence and deployment choice to build predictive AI around your resources.",
+    "cta": "Explore your frugal AI pilot",
+    "proof": "Explore existing evidence",
+    "why": "Frugality starts with the business need",
+    "definition": "Frugal AI aims to use the resources needed for a specific goal. Green AI brings computational efficiency into evaluation alongside predictive quality. For your organization, the starting point is a decision to improve, relevant data and measurable success criteria.",
+    "pillars": [
+      [
+        "Learn progressively",
+        "ERC updates counts associated with observations and their classes. A new validated observation can enrich the existing model without starting the entire learning process again."
+      ],
+      [
+        "Understand before acting",
+        "Neurytika exposes the feature combinations and observations supporting a proposal. Your experts examine them, discuss the result and retain the final decision."
+      ],
+      [
+        "Right-size deployment",
+        "On your infrastructure or in your chosen cloud: a pilot helps select a configuration suited to your volume, latency and update frequency."
+      ]
+    ],
+    "loop": "Learning that builds on your expertise",
+    "steps": [
+      "New observation",
+      "Validate the actual outcome",
+      "Update counts",
+      "Evaluate and decide"
+    ],
+    "looptext": "Validated feedback supplies a new learning example. Your team controls observation quality and evaluates model versions before release.",
+    "evidence": "Our contribution, documented in research",
+    "evtext": "The ERC paper in Neurocomputing describes a one-pass learning rule and analyses computation and memory costs. Section 6.5 reports experiments on an Intel Xeon platform with 2 vCPUs and 16 GB RAM, without a GPU. This provides a concrete basis for evaluating CPU deployment.",
+    "evsub": "Our evidence library presents published classification results and an actual Neurytika report. A pilot extends these artifacts with energy and resource measurements in your environment.",
+    "cases": "Three settings where this approach makes sense",
+    "examples": [
+      [
+        "Networks and infrastructure",
+        "An expert reviews a proposed priority, checks the available evidence and validates the observed outcome. New cases progressively enrich the model."
+      ],
+      [
+        "Industrial quality",
+        "Teams connect production measurements to validated inspection outcomes. They examine patterns associated with defects and evaluate successive updates."
+      ],
+      [
+        "Public services and regulated organizations",
+        "Staff can inspect and discuss explicit evidence behind a proposal. The project brings together relevant data, traceability and deployment control."
+      ]
+    ],
+    "casenote": "Illustrative pilot scenarios to develop with your team.",
+    "measure": "A pilot to measure value and resources",
+    "metrics": [
+      [
+        "Quality and usefulness",
+        "Compare predictions on a separate test set and ask domain experts to assess explanations."
+      ],
+      [
+        "Computation and memory",
+        "Measure initial training time, update cost, latency and peak memory."
+      ],
+      [
+        "Energy and scope",
+        "Measure energy on the selected hardware; document volume, transfers, hardware lifetime and carbon assumptions."
+      ],
+      [
+        "Fair comparison",
+        "Compare a reference solution on the same data and hardware, at a defined service quality."
+      ]
+    ],
+    "ref": "References to frame your approach",
+    "afnor": "AFNOR SPEC 2314 offers a framework for measuring and reducing AI environmental impacts and supporting verifiable claims.",
+    "green": "Green AI proposes evaluating efficiency alongside accuracy.",
+    "cnil": "CNIL recommends limiting processed data to what is relevant and necessary for the purpose.",
+    "refnote": "These references guide the evaluation approach; project measurements establish environmental results.",
+    "faq": "Your questions about frugal AI",
+    "qa": [
+      [
+        "Can incremental learning avoid full retraining?",
+        "ERC can incorporate labelled observations by updating its counts. The pilot protocol defines when to update, how to control quality and how to handle changes to the task."
+      ],
+      [
+        "How can I establish energy savings for my project?",
+        "Together we define a baseline, hardware and target quality, then measure training, updates and inference. Results distinguish measured energy from estimated carbon emissions."
+      ],
+      [
+        "Is local deployment sufficient for frugality?",
+        "Local and cloud options are assessed against hardware utilization, volume, data transfers and service needs. A pilot compares those parameters."
+      ]
+    ],
+    "next": "Build useful, explainable, right-sized AI",
+    "nexttext": "Bring a business case and a data sample. Together with your experts, we define outcomes, observations to validate and resources to measure.",
+    "demo": "See the electricity-grid demonstration",
+    "label": "Frugal AI & Green AI"
+  },
+  "es": {
+    "title": "IA frugal y Green AI: aprender continuamente, decidir con confianza",
+    "intro": "Ponga el cálculo al servicio de sus expertos. Con Neurytika, Celeste AI combina aprendizaje incremental, evidencia explícita y opciones de despliegue para adaptar la IA predictiva a sus recursos.",
+    "cta": "Evaluar su proyecto de IA frugal",
+    "proof": "Ver las pruebas existentes",
+    "why": "La frugalidad empieza por la necesidad de negocio",
+    "definition": "La IA frugal busca utilizar los recursos necesarios para un objetivo concreto. Green AI incorpora la eficiencia computacional a la evaluación junto con la calidad predictiva. El punto de partida es una decisión que mejorar, datos pertinentes y criterios de éxito medibles.",
+    "pillars": [
+      [
+        "Aprender progresivamente",
+        "ERC actualiza los contadores asociados a las observaciones y sus clases. Una nueva observación validada puede enriquecer el modelo existente sin reiniciar todo el aprendizaje."
+      ],
+      [
+        "Comprender antes de actuar",
+        "Neurytika muestra las combinaciones de características y las observaciones que respaldan una propuesta. Sus expertos las examinan, debaten el resultado y conservan la decisión final."
+      ],
+      [
+        "Dimensionar el despliegue",
+        "En su infraestructura o en la nube elegida: el piloto permite seleccionar una configuración adecuada al volumen, la latencia y la frecuencia de actualización."
+      ]
+    ],
+    "loop": "Un aprendizaje que aprovecha su experiencia",
+    "steps": [
+      "Nueva observación",
+      "Validar el resultado real",
+      "Actualizar contadores",
+      "Evaluar y decidir"
+    ],
+    "looptext": "La información validada aporta un nuevo ejemplo de aprendizaje. El equipo controla la calidad de las observaciones y evalúa las versiones del modelo antes de utilizarlas.",
+    "evidence": "Nuestra aportación, documentada en la investigación",
+    "evtext": "El artículo de ERC en Neurocomputing describe una regla de aprendizaje de una sola pasada y analiza los costes de cálculo y memoria. La sección 6.5 presenta experimentos en una plataforma Intel Xeon con 2 vCPU y 16 GB de RAM, sin GPU. Es una base concreta para evaluar un despliegue en CPU.",
+    "evsub": "El dossier de evidencias presenta resultados publicados de clasificación y un informe real de Neurytika. El piloto añade mediciones de energía y recursos en su entorno.",
+    "cases": "Tres contextos donde este enfoque tiene sentido",
+    "examples": [
+      [
+        "Redes e infraestructuras",
+        "Un experto revisa una propuesta de priorización, comprueba la evidencia y valida el resultado observado. Los nuevos casos enriquecen progresivamente el modelo."
+      ],
+      [
+        "Calidad industrial",
+        "Los equipos relacionan medidas de producción con resultados de inspección validados. Examinan los patrones asociados a defectos y evalúan actualizaciones sucesivas."
+      ],
+      [
+        "Servicios públicos y organizaciones reguladas",
+        "Los profesionales examinan y debaten la evidencia explícita detrás de una propuesta. El proyecto combina pertinencia de los datos, trazabilidad y control del despliegue."
+      ]
+    ],
+    "casenote": "Ejemplos de pilotos para desarrollar con su equipo.",
+    "measure": "Un piloto para medir valor y recursos",
+    "metrics": [
+      [
+        "Calidad y utilidad",
+        "Comparar predicciones en un conjunto de prueba separado y evaluar las explicaciones con expertos."
+      ],
+      [
+        "Cálculo y memoria",
+        "Medir el tiempo de aprendizaje inicial, el coste de actualización, la latencia y la memoria máxima."
+      ],
+      [
+        "Energía y alcance",
+        "Medir energía en el hardware elegido; documentar volumen, transferencias, vida útil y supuestos de carbono."
+      ],
+      [
+        "Comparación equitativa",
+        "Comparar una solución de referencia con los mismos datos y hardware, a una calidad de servicio definida."
+      ]
+    ],
+    "ref": "Referencias para orientar su proyecto",
+    "afnor": "AFNOR SPEC 2314 ofrece un marco para medir y reducir el impacto ambiental de la IA y fundamentar afirmaciones verificables.",
+    "green": "Green AI propone evaluar la eficiencia junto con la precisión.",
+    "cnil": "La CNIL recomienda limitar los datos tratados a los pertinentes y necesarios para la finalidad.",
+    "refnote": "Estas referencias orientan la evaluación; las mediciones del proyecto establecen los resultados ambientales.",
+    "faq": "Sus preguntas sobre IA frugal",
+    "qa": [
+      [
+        "¿El aprendizaje incremental puede evitar un reentrenamiento completo?",
+        "ERC puede incorporar observaciones etiquetadas actualizando sus contadores. El protocolo define cuándo actualizar, cómo controlar la calidad y cómo gestionar cambios en el problema."
+      ],
+      [
+        "¿Cómo conocer el ahorro energético de mi proyecto?",
+        "Definimos una referencia, un hardware y una calidad objetivo, y medimos aprendizaje, actualizaciones e inferencia. Los resultados distinguen energía medida y emisiones de carbono estimadas."
+      ],
+      [
+        "¿Basta con un despliegue local para ser frugal?",
+        "Las opciones locales y en la nube se evalúan según la utilización del hardware, el volumen, los intercambios de datos y el servicio requerido. El piloto compara estos parámetros."
+      ]
+    ],
+    "next": "Construyamos una IA útil, explicable y proporcionada",
+    "nexttext": "Aporte un caso de negocio y una muestra de datos. Con sus expertos definimos los resultados, las observaciones que validar y los recursos que medir.",
+    "demo": "Ver la demostración de la red eléctrica",
+    "label": "IA frugal y Green AI"
+  }
+}

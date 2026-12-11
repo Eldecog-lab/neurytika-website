@@ -7354,5 +7354,221 @@
   "91.0": {
     "fr": "91,0",
     "es": "91,0"
+  },
+  "Frugal AI & Green AI: learn continuously, decide with confidence": {
+    "fr": "IA frugale & Green AI : apprendre en continu, décider avec confiance",
+    "es": "IA frugal y Green AI: aprender continuamente, decidir con confianza"
+  },
+  "Put computation to work for your experts. With Neurytika, Celeste AI combines incremental learning, explicit evidence and deployment choice to build predictive AI around your resources.": {
+    "fr": "Mettez le calcul au service de vos experts. Avec Neurytika, Celeste AI associe apprentissage incrémental, preuves explicites et choix de déploiement pour construire une IA prédictive adaptée à vos ressources.",
+    "es": "Ponga el cálculo al servicio de sus expertos. Con Neurytika, Celeste AI combina aprendizaje incremental, evidencia explícita y opciones de despliegue para adaptar la IA predictiva a sus recursos."
+  },
+  "Explore your frugal AI pilot": {
+    "fr": "Évaluer votre projet d’IA frugale",
+    "es": "Evaluar su proyecto de IA frugal"
+  },
+  "Explore existing evidence": {
+    "fr": "Voir les preuves existantes",
+    "es": "Ver las pruebas existentes"
+  },
+  "Frugality starts with the business need": {
+    "fr": "La frugalité commence par le besoin métier",
+    "es": "La frugalidad empieza por la necesidad de negocio"
+  },
+  "Frugal AI aims to use the resources needed for a specific goal. Green AI brings computational efficiency into evaluation alongside predictive quality. For your organization, the starting point is a decision to improve, relevant data and measurable success criteria.": {
+    "fr": "L’IA frugale vise à mobiliser les ressources utiles à un objectif précis. Le Green AI invite à évaluer l’efficacité du calcul aux côtés de la qualité prédictive. Pour votre organisation, le point de départ est une décision à améliorer, des données pertinentes et des critères de réussite mesurables.",
+    "es": "La IA frugal busca utilizar los recursos necesarios para un objetivo concreto. Green AI incorpora la eficiencia computacional a la evaluación junto con la calidad predictiva. El punto de partida es una decisión que mejorar, datos pertinentes y criterios de éxito medibles."
+  },
+  "Learn progressively": {
+    "fr": "Apprendre progressivement",
+    "es": "Aprender progresivamente"
+  },
+  "ERC updates counts associated with observations and their classes. A new validated observation can enrich the existing model without starting the entire learning process again.": {
+    "fr": "ERC met à jour les compteurs associés aux observations et à leurs classes. Une nouvelle observation validée peut enrichir le modèle existant sans reprendre tout l’apprentissage depuis le début.",
+    "es": "ERC actualiza los contadores asociados a las observaciones y sus clases. Una nueva observación validada puede enriquecer el modelo existente sin reiniciar todo el aprendizaje."
+  },
+  "Understand before acting": {
+    "fr": "Comprendre avant d’agir",
+    "es": "Comprender antes de actuar"
+  },
+  "Neurytika exposes the feature combinations and observations supporting a proposal. Your experts examine them, discuss the result and retain the final decision.": {
+    "fr": "Neurytika rend visibles les combinaisons de caractéristiques et les observations qui soutiennent une proposition. Vos experts les examinent, discutent le résultat et conservent la décision finale.",
+    "es": "Neurytika muestra las combinaciones de características y las observaciones que respaldan una propuesta. Sus expertos las examinan, debaten el resultado y conservan la decisión final."
+  },
+  "Right-size deployment": {
+    "fr": "Dimensionner le déploiement",
+    "es": "Dimensionar el despliegue"
+  },
+  "On your infrastructure or in your chosen cloud: a pilot helps select a configuration suited to your volume, latency and update frequency.": {
+    "fr": "Sur votre infrastructure ou dans le cloud de votre choix : le pilote sert à choisir une configuration adaptée au volume, à la latence et à la fréquence des mises à jour.",
+    "es": "En su infraestructura o en la nube elegida: el piloto permite seleccionar una configuración adecuada al volumen, la latencia y la frecuencia de actualización."
+  },
+  "Learning that builds on your expertise": {
+    "fr": "Un apprentissage qui capitalise sur votre expertise",
+    "es": "Un aprendizaje que aprovecha su experiencia"
+  },
+  "New observation": {
+    "fr": "Observation nouvelle",
+    "es": "Nueva observación"
+  },
+  "Validate the actual outcome": {
+    "fr": "Validation du résultat réel",
+    "es": "Validar el resultado real"
+  },
+  "Update counts": {
+    "fr": "Mise à jour des compteurs",
+    "es": "Actualizar contadores"
+  },
+  "Evaluate and decide": {
+    "fr": "Évaluation et décision experte",
+    "es": "Evaluar y decidir"
+  },
+  "Validated feedback supplies a new learning example. Your team controls observation quality and evaluates model versions before release.": {
+    "fr": "Le retour validé apporte une nouvelle donnée d’apprentissage. L’équipe contrôle la qualité des observations et évalue les versions du modèle avant leur mise en service.",
+    "es": "La información validada aporta un nuevo ejemplo de aprendizaje. El equipo controla la calidad de las observaciones y evalúa las versiones del modelo antes de utilizarlas."
+  },
+  "Our contribution, documented in research": {
+    "fr": "Notre apport, documenté dans la recherche",
+    "es": "Nuestra aportación, documentada en la investigación"
+  },
+  "The ERC paper in Neurocomputing describes a one-pass learning rule and analyses computation and memory costs. Section 6.5 reports experiments on an Intel Xeon platform with 2 vCPUs and 16 GB RAM, without a GPU. This provides a concrete basis for evaluating CPU deployment.": {
+    "fr": "L’article ERC publié dans Neurocomputing décrit une règle d’apprentissage en un passage et analyse les coûts de calcul et de mémoire. Les expériences de la section 6.5 ont été réalisées sur une plateforme Intel Xeon à 2 vCPU et 16 Go de RAM, sans GPU. C’est une base concrète pour étudier un déploiement sur CPU.",
+    "es": "El artículo de ERC en Neurocomputing describe una regla de aprendizaje de una sola pasada y analiza los costes de cálculo y memoria. La sección 6.5 presenta experimentos en una plataforma Intel Xeon con 2 vCPU y 16 GB de RAM, sin GPU. Es una base concreta para evaluar un despliegue en CPU."
+  },
+  "Our evidence library presents published classification results and an actual Neurytika report. A pilot extends these artifacts with energy and resource measurements in your environment.": {
+    "fr": "Le dossier de preuves présente les résultats de classification publiés et un véritable rapport Neurytika. Le pilote complète ces éléments par des mesures d’énergie et d’utilisation des ressources sur votre environnement.",
+    "es": "El dossier de evidencias presenta resultados publicados de clasificación y un informe real de Neurytika. El piloto añade mediciones de energía y recursos en su entorno."
+  },
+  "Three settings where this approach makes sense": {
+    "fr": "Trois situations où cette approche prend du sens",
+    "es": "Tres contextos donde este enfoque tiene sentido"
+  },
+  "Networks and infrastructure": {
+    "fr": "Réseaux et infrastructures",
+    "es": "Redes e infraestructuras"
+  },
+  "An expert reviews a proposed priority, checks the available evidence and validates the observed outcome. New cases progressively enrich the model.": {
+    "fr": "Un expert examine une proposition de priorisation, vérifie les éléments disponibles puis valide le résultat observé. Les nouveaux cas enrichissent progressivement le modèle.",
+    "es": "Un experto revisa una propuesta de priorización, comprueba la evidencia y valida el resultado observado. Los nuevos casos enriquecen progresivamente el modelo."
+  },
+  "Teams connect production measurements to validated inspection outcomes. They examine patterns associated with defects and evaluate successive updates.": {
+    "fr": "Les équipes rapprochent les mesures de production des résultats de contrôle validés. Elles examinent les motifs associés aux défauts et évaluent les mises à jour successives.",
+    "es": "Los equipos relacionan medidas de producción con resultados de inspección validados. Examinan los patrones asociados a defectos y evalúan actualizaciones sucesivas."
+  },
+  "Public services and regulated organizations": {
+    "fr": "Services publics et organisations réglementées",
+    "es": "Servicios públicos y organizaciones reguladas"
+  },
+  "Staff can inspect and discuss explicit evidence behind a proposal. The project brings together relevant data, traceability and deployment control.": {
+    "fr": "Les agents disposent d’éléments explicites pour examiner une proposition et la discuter. Le projet articule pertinence des données, traçabilité et maîtrise du déploiement.",
+    "es": "Los profesionales examinan y debaten la evidencia explícita detrás de una propuesta. El proyecto combina pertinencia de los datos, trazabilidad y control del despliegue."
+  },
+  "Illustrative pilot scenarios to develop with your team.": {
+    "fr": "Exemples de pilotes à construire avec vos équipes.",
+    "es": "Ejemplos de pilotos para desarrollar con su equipo."
+  },
+  "A pilot to measure value and resources": {
+    "fr": "Un pilote pour mesurer la valeur et les ressources",
+    "es": "Un piloto para medir valor y recursos"
+  },
+  "Quality and usefulness": {
+    "fr": "Qualité et utilité",
+    "es": "Calidad y utilidad"
+  },
+  "Compare predictions on a separate test set and ask domain experts to assess explanations.": {
+    "fr": "Comparer les prédictions sur un jeu de test séparé et faire examiner les explications par les experts.",
+    "es": "Comparar predicciones en un conjunto de prueba separado y evaluar las explicaciones con expertos."
+  },
+  "Computation and memory": {
+    "fr": "Calcul et mémoire",
+    "es": "Cálculo y memoria"
+  },
+  "Measure initial training time, update cost, latency and peak memory.": {
+    "fr": "Mesurer le temps d’apprentissage initial, le coût d’une mise à jour, la latence et la mémoire maximale.",
+    "es": "Medir el tiempo de aprendizaje inicial, el coste de actualización, la latencia y la memoria máxima."
+  },
+  "Energy and scope": {
+    "fr": "Énergie et périmètre",
+    "es": "Energía y alcance"
+  },
+  "Measure energy on the selected hardware; document volume, transfers, hardware lifetime and carbon assumptions.": {
+    "fr": "Mesurer l’énergie sur le matériel choisi ; documenter le volume, les transferts, la durée de vie du matériel et les hypothèses carbone.",
+    "es": "Medir energía en el hardware elegido; documentar volumen, transferencias, vida útil y supuestos de carbono."
+  },
+  "Fair comparison": {
+    "fr": "Comparaison équitable",
+    "es": "Comparación equitativa"
+  },
+  "Compare a reference solution on the same data and hardware, at a defined service quality.": {
+    "fr": "Comparer à une solution de référence sur les mêmes données et le même matériel, à qualité de service définie.",
+    "es": "Comparar una solución de referencia con los mismos datos y hardware, a una calidad de servicio definida."
+  },
+  "References to frame your approach": {
+    "fr": "Des références pour cadrer votre démarche",
+    "es": "Referencias para orientar su proyecto"
+  },
+  "AFNOR SPEC 2314 offers a framework for measuring and reducing AI environmental impacts and supporting verifiable claims.": {
+    "fr": "AFNOR SPEC 2314 propose un cadre pour mesurer et réduire l’impact environnemental de l’IA et étayer les allégations.",
+    "es": "AFNOR SPEC 2314 ofrece un marco para medir y reducir el impacto ambiental de la IA y fundamentar afirmaciones verificables."
+  },
+  "Green AI proposes evaluating efficiency alongside accuracy.": {
+    "fr": "Green AI propose d’évaluer l’efficacité aux côtés de la précision.",
+    "es": "Green AI propone evaluar la eficiencia junto con la precisión."
+  },
+  "CNIL recommends limiting processed data to what is relevant and necessary for the purpose.": {
+    "fr": "La CNIL recommande de limiter les données traitées à celles qui sont pertinentes et nécessaires à la finalité.",
+    "es": "La CNIL recomienda limitar los datos tratados a los pertinentes y necesarios para la finalidad."
+  },
+  "These references guide the evaluation approach; project measurements establish environmental results.": {
+    "fr": "Ces références orientent la démarche d’évaluation ; les résultats environnementaux sont établis par les mesures du projet.",
+    "es": "Estas referencias orientan la evaluación; las mediciones del proyecto establecen los resultados ambientales."
+  },
+  "Your questions about frugal AI": {
+    "fr": "Vos questions sur l’IA frugale",
+    "es": "Sus preguntas sobre IA frugal"
+  },
+  "Can incremental learning avoid full retraining?": {
+    "fr": "L’apprentissage incrémental peut-il éviter un réentraînement complet ?",
+    "es": "¿El aprendizaje incremental puede evitar un reentrenamiento completo?"
+  },
+  "ERC can incorporate labelled observations by updating its counts. The pilot protocol defines when to update, how to control quality and how to handle changes to the task.": {
+    "fr": "ERC peut intégrer des observations étiquetées par mise à jour de ses compteurs. Le protocole du pilote précise quand mettre à jour le modèle, comment contrôler la qualité et comment gérer les évolutions du problème.",
+    "es": "ERC puede incorporar observaciones etiquetadas actualizando sus contadores. El protocolo define cuándo actualizar, cómo controlar la calidad y cómo gestionar cambios en el problema."
+  },
+  "How can I establish energy savings for my project?": {
+    "fr": "Comment connaître le gain énergétique de mon projet ?",
+    "es": "¿Cómo conocer el ahorro energético de mi proyecto?"
+  },
+  "Together we define a baseline, hardware and target quality, then measure training, updates and inference. Results distinguish measured energy from estimated carbon emissions.": {
+    "fr": "Nous définissons ensemble un scénario de référence, un matériel et une qualité cible, puis mesurons l’apprentissage, les mises à jour et l’inférence. Les résultats distinguent énergie mesurée et estimation carbone.",
+    "es": "Definimos una referencia, un hardware y una calidad objetivo, y medimos aprendizaje, actualizaciones e inferencia. Los resultados distinguen energía medida y emisiones de carbono estimadas."
+  },
+  "Is local deployment sufficient for frugality?": {
+    "fr": "Le déploiement local suffit-il pour être frugal ?",
+    "es": "¿Basta con un despliegue local para ser frugal?"
+  },
+  "Local and cloud options are assessed against hardware utilization, volume, data transfers and service needs. A pilot compares those parameters.": {
+    "fr": "Le choix local ou cloud s’évalue avec le taux d’utilisation du matériel, les volumes, les échanges de données et les besoins de service. Le pilote permet de comparer ces paramètres.",
+    "es": "Las opciones locales y en la nube se evalúan según la utilización del hardware, el volumen, los intercambios de datos y el servicio requerido. El piloto compara estos parámetros."
+  },
+  "Build useful, explainable, right-sized AI": {
+    "fr": "Construisons une IA utile, explicable et proportionnée",
+    "es": "Construyamos una IA útil, explicable y proporcionada"
+  },
+  "Bring a business case and a data sample. Together with your experts, we define outcomes, observations to validate and resources to measure.": {
+    "fr": "Apportez un cas métier et un échantillon de données. Nous cadrons avec vos experts les résultats attendus, les observations à valider et les ressources à mesurer.",
+    "es": "Aporte un caso de negocio y una muestra de datos. Con sus expertos definimos los resultados, las observaciones que validar y los recursos que medir."
+  },
+  "See the electricity-grid demonstration": {
+    "fr": "Voir la démonstration réseau électrique",
+    "es": "Ver la demostración de la red eléctrica"
+  },
+  "Frugal AI & Green AI": {
+    "fr": "IA frugale & Green AI",
+    "es": "IA frugal y Green AI"
+  },
+  "Frugal AI & Green AI: learn continuously, decide with confidence | Celeste AI": {
+    "fr": "IA frugale & Green AI : apprendre en continu, décider avec confiance | Celeste AI",
+    "es": "IA frugal y Green AI: aprender continuamente, decidir con confianza | Celeste AI"
   }
 }

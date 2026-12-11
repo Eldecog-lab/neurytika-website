@@ -55,3 +55,6 @@ https://ai.celeste.aero/es/ia-responsable/
 https://ai.celeste.aero/find-your-ai/
 https://ai.celeste.aero/fr/trouver-votre-solution/
 https://ai.celeste.aero/es/encuentre-su-solucion/
+https://ai.celeste.aero/frugal-ai/
+https://ai.celeste.aero/fr/ia-frugale/
+https://ai.celeste.aero/es/ia-frugal/

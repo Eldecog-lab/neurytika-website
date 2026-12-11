@@ -399,4 +399,28 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://ai.celeste.aero/es/encuentre-su-solucion/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.celeste.aero/find-your-ai/" />
   </url>
+  <url>
+    <loc>https://ai.celeste.aero/frugal-ai/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai.celeste.aero/frugal-ai/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ai.celeste.aero/fr/ia-frugale/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ai.celeste.aero/es/ia-frugal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.celeste.aero/frugal-ai/" />
+  </url>
+  <url>
+    <loc>https://ai.celeste.aero/fr/ia-frugale/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai.celeste.aero/frugal-ai/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ai.celeste.aero/fr/ia-frugale/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ai.celeste.aero/es/ia-frugal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.celeste.aero/frugal-ai/" />
+  </url>
+  <url>
+    <loc>https://ai.celeste.aero/es/ia-frugal/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai.celeste.aero/frugal-ai/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ai.celeste.aero/fr/ia-frugale/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ai.celeste.aero/es/ia-frugal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.celeste.aero/frugal-ai/" />
+  </url>
 </urlset>
